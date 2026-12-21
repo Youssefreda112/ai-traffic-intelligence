@@ -1,4 +1,15 @@
-AI_Traffic_Intelligence_System.docx
-.vscode
-.venv
-__pycache__
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors
+.vscode/
+
+# Local media (large videos are not tracked)
+data/raw_videos/*.mp4
+data/processed_videos/*.mp4
+
+# Model weights (downloaded automatically by Ultralytics on first run)
+*.pt
